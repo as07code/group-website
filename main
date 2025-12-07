@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Places to Visit in Malaysia</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MAIN TITLE -->
+    <section class="title-section">
+        <h1>Places to Visit in Malaysia</h1>
+    </section>
+
+    <!-- STATES CARDS -->
+    <section class="states-section">
+        <div class="states-container">
+
+            <div class="state-card">
+                <img src="assets/images/penang.jpg" alt="Penang">
+                <h3>Penang</h3>
+            </div>
+
+            <div class="state-card">
+                <img src="assets/images/kualalumpur.jpg" alt="Kuala Lumpur">
+                <h3>Kuala Lumpur</h3>
+            </div>
+
+            <div class="state-card">
+                <img src="assets/images/sabah.jpg" alt="Sabah">
+                <h3>Sabah</h3>
+            </div>
+
+            <div class="state-card">
+                <img src="assets/images/melaka.jpg" alt="Melaka">
+                <h3>Melaka</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY VISIT MALAYSIA -->
+    <section class="why-section">
+        <h2>Why Visit Malaysia?</h2>
+        <p>
+            Malaysia is a vibrant country filled with cultural diversity, beautiful islands,
+            delicious food, and modern attractions. From bustling cities like Kuala Lumpur
+            to the breathtaking nature in Sabah and Sarawak, Malaysia offers something for
+            every type of traveller. Whether you enjoy beaches, rainforests, heritage sites,
+            or shopping festivals, Malaysia is a destination full of wonders and adventures.
+        </p>
+    </section>
+
+    <!-- LINKS SECTION -->
+    <section class="links-section">
+        <p><a href="about.html">Group Members</a></p>
+        <p><a href="feedback.php">Send Us Your Feedback</a></p>
+    </section>
+
+</body>
+</html>
